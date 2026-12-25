@@ -1,0 +1,14 @@
+Full local suite log, fix for the missing GPU ledger table, roadmap extension
+
+- docs/evidence/local-ci/2026-12-12-full-suite.log: 2,279 tests on Windows,
+  2,223 passed, 43 skipped, 13 failed (10 need Linux, 2 are start-time
+  thresholds on a slow machine, 1 real defect).
+- compute_engine/policy.py: a missing gpu_jobs ledger (fresh installation)
+  counts as zero spend instead of failing the compute router.
+- Performance test compared alone on the current commit and on a01da8f:
+  both fail on this machine, so the cause is the machine.
+- docs/audits/2026-12-12-roadmap-extension-first-pass.md and phase-mapping.csv:
+  the 1,657 partial and missing requirements, each given a roadmap phase
+  (automatic first pass).
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
